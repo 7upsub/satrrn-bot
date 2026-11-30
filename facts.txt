@@ -1,0 +1,85 @@
+'BLOXcon' was Roblox's first real-life fan convention series, held in Chicago, London, and New York in 2013.
+Before BLOXcon, Roblox hosted smaller local meetups called 'Roblox Rally' in 2011 and 'Roblox Game Conference' in 2012.
+The 'R15' avatar rig (with 15 body parts and knees/elbows) was introduced in 2016 alongside the classic 'R6' rig.
+'Rthro' (originally called Anthro) was unveiled at RDC 2017 and launched in 2018 to give avatars realistic proportions.
+Dynamic Faces (animated heads that blink and move their mouths) were introduced in 2022.
+'Egg Hunts' were annual Easter events where players hunted for dozens of themed eggs across games to keep as hats.
+'Egg Hunt 2018: The Great Yolktales' is widely considered by fans to be the best Roblox Egg Hunt ever made.
+'The Hunt: First Edition' in 2024 marked the return of massive platform-wide multi-game events.
+'Bloxy Awards' started in 2013 to celebrate the best Roblox developers, games, and video creators.
+The Bloxy Awards were rebranded to the 'Roblox Innovation Awards' in 2022.
+Roblox's longest-ever outage happened from October 28 to October 31, 2021, lasting roughly 73 hours.
+Contrary to popular rumor, the October 2021 outage was caused by backend infrastructure issues—not a Chipotle burrito promotion.
+The 'Bloxxer' badge was awarded to players who achieved at least 250 knockouts (KOs) and had more KOs than wipeouts (WOs).
+The 'Bricksmith' badge was awarded to creators whose games reached 1,000 total visits.
+The 'Homestead' badge was earned when a player's place received 100 total visits.
+The 'Friendship' badge used to be awarded when you added at least 20 friends on Roblox.
+The 'Inviter' badge was given to players who successfully invited 3 friends to join Roblox.
+The 'Combat Initiation' badge was awarded for getting your first 10 KOs in brickbattle games.
+The 'Warrior' badge was earned by reaching 100 KOs in classic Roblox combat games.
+In 2015, Roblox replaced the 'Friends' and 'Best Friends' system with 'Friends' and 'Followers', capping friend lists at 200.
+In 2024, Roblox finally raised the maximum friend limit from 200 up to 1,000.
+'Gears' were usable items from the catalog (like swords, skateboards, and potions) that players could bring into games.
+Most modern Roblox games disable catalog Gears because overpowered items like the 'Subspace Tripmine' or 'Darkheart' break gameplay.
+The 'Illumina', 'Darkheart', 'Venomshank', 'Ghostwalker', 'Firebrand', 'Ice Dagger', and 'Windforce' are the 7 SFOTH Swords.
+Roblox uses a modified version of the Lua programming language called 'Luau'.
+Luau was open-sourced by Roblox in 2021 so developers outside Roblox could also use it.
+'DevEx' (Developer Exchange) launched in October 2013, allowing developers to cash out earned Robux for real money.
+Roblox launched on iOS (iPhone and iPad) in December 2012.
+Roblox launched on Android devices in July 2014.
+Roblox launched on Xbox One in November 2015 as its first console release.
+Roblox finally released on PlayStation 4 and PlayStation 5 in October 2023.
+Roblox became available natively on Meta Quest VR headsets in 2023.
+In 2021, Roblox officially changed the word 'Games' to 'Experiences' across its platform.
+Roblox went public on the New York Stock Exchange (NYSE) under the ticker symbol RBLX on March 10, 2021.
+The classic 'Roblox 2.0' character package was released in 2010 and caused massive debate among purists who preferred blocky avatars.
+The 'Man' and 'Woman' avatar packages were released for free in 2012 and became the default look for millions of new players.
+The 'Bacon Hair' (Pal Hair) became iconic in 2014 when it was added as the default free hair for new male avatars.
+The 'Acorn Hair' (Chestnut Bun) became the iconic default hair for new female avatars in 2014.
+'Winning Smile' became one of the most memed free faces on Roblox after its release in 2020.
+The 'Check It' face is one of the most recognizable smirk faces in Roblox meme history.
+'Chill' and 'Man Face' are two of the most famous free avatar faces ever released on Roblox.
+'UGC' (User-Generated Content) for catalog hats and accessories launched in August 2019.
+Before UGC launched, every single hat, face, and gear on Roblox was created exclusively by Roblox staff.
+'Korblox Deathspeaker' is famous for its tiny floating right leg, which players wear to make one leg look invisible.
+The 'Headless Horseman' bundle costs 31,000 Robux and is only sold during October for Halloween.
+'Bloxy Cola' is the most iconic fictional beverage in Roblox, complete with its signature 'slurp' and 'ahhh' sound effects.
+'Witches Brew' is a classic purple potion gear that turns your character's head huge when drunk.
+'Cheezburger' is one of the oldest food gears on Roblox, playing a 'Mmm, cheezburger!' sound when eaten.
+'Epicsauce' is a classic hot sauce gear that makes your character breathe fire and run super fast.
+The 'Gravity Coil' (blue) lets players jump higher, while the 'Speed Coil' (red) makes players run faster.
+The 'Regen Coil' (green) slowly heals a player's health bar while equipped.
+The 'Fusion Coil' combines the powers of both the Speed Coil and Gravity Coil into one purple coil.
+'Obby' is a Roblox-specific slang term short for 'Obstacle Course'.
+'Tycoon' games on Roblox became popular around 2008, starting with simple dropper-and-conveyor factories.
+'Cart Ride into...' games (like Cart Ride into Rdite or SpongeBob) were huge in the late 2000s and early 2010s.
+'Survive the Disasters!' by Vyriss was one of the earliest disaster-survival games, predating Natural Disaster Survival.
+'Catalog' items used to have 'Comments' enabled on every item page until spam bots forced Roblox to remove them.
+Roblox used to feature a 'Genre' filter on the Games page (Town and City, Sci-Fi, Ninja, Pirate, Western, etc.).
+The 'Welcome to Roblox Building' game was an official 2011 starter place where players could build models and save them.
+'Super Nostalgia Zone' by CloneTrooper1019 accurately recreates the 2006–2008 Roblox client inside modern Roblox.
+'RetroStudio' is a popular player-made game that lets users build and play games in a 2009–2015 Roblox style.
+In November 2020, Lil Nas X performed a virtual concert inside Roblox that drew over 33 million visits.
+The '24kGoldn', 'Twenty One Pilots', and 'Zara Larsson' concerts were part of Roblox's push into virtual music events.
+'Spatial Voice' (in-game voice chat) began rolling out to age-verified users in late 2021.
+Roblox introduced 'Layered Clothing' (3D jackets, sweaters, and shoes that stretch over any body type) in 2022.
+The 'Dynamic Lighting' update in 2013 finally added real-time shadows and day/night lighting to Roblox games.
+The 'Future Is Bright' lighting overhaul gave Roblox games realistic shadows, reflections, and indoor lighting.
+'Smooth Terrain' replaced the old blocky, voxel-style terrain in 2015.
+'MeshParts' were introduced in 2016, allowing developers to import custom 3D models from Blender into Roblox.
+Before MeshParts, builders had to use 'CSG' (Constructive Solid Geometry) Unions or hundreds of tiny bricks to make curves.
+'FE' (FilteringEnabled) became mandatory for all games in 2018 to stop exploiters from ruining servers for everyone.
+Prior to FilteringEnabled, exploiters could change the skybox, play loud audio, or delete the entire map for all players.
+'Audio Privacy' update in March 2022 made all uploaded audio files longer than 6 seconds private to their uploader.
+'It's Raining Tacos' by Parry Gripp is one of the most iconic meme songs in Roblox history.
+'Caramelldansen' and 'Spooky Scary Skeletons' were among the most played boombox songs on Roblox in the 2010s.
+The 'Golden Boombox' gear allowed players to play custom audio IDs out loud for everyone nearby to hear.
+'Admin Commands' (like Kohls Admin Infinite and HD Admin) were in almost every hangout game in the 2010s.
+Typing `:ff me` (forcefield), `:fly me`, or `:jail all` are classic commands from Kohl's Admin.
+'FREE ADMIN' obbies were a staple of the Roblox front page during the 2012–2016 era.
+'Get Eaten' by TehEpikDuck was one of the most chaotic and popular physics games of 2012.
+'Destruction Simulator' and 'Bee Swarm Simulator' helped kick off the massive 'Simulator' trend in 2018.
+'Bee Swarm Simulator' by Onett is famous for its massive seasonal Beesmas updates.
+'Doors' by LSPLASH became a viral horror sensation in 2022, hitting over 1 billion visits in just a few months.
+'Piggy' by MiniToon started as a Granny-inspired Peppa Pig parody in 2020 and grew into a massive storyline franchise.
+Over 70 million daily active users play Roblox every day across the globe.
